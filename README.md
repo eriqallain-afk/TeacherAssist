@@ -2,6 +2,7 @@
 
 > **Statut : 🅿️ RÉSERVÉ — repo non initialisé.**
 > Dépôt de l'écosystème **EA|IA** créé mais **pas encore défini comme produit**.
+> Intention déclarée (description du repo) : **« Plate-forme web d'assistance éducationnelle »**.
 > Ce README est un marqueur volontaire ; il sera remplacé lorsque le produit sera cadré.
 
 ---
@@ -15,8 +16,9 @@
 ## Ce qu'il n'est PAS (encore)
 
 - ❌ Pas un produit actif. Pas d'équipe d'agents. Pas de gateway `OPS-RouterIA`.
-- ❌ Aucune décision prise sur son domaine, son sigle d'agents, ou son rattachement
-  (possible proximité thématique avec **EDU_SERVICES** — à confirmer avec EA).
+- ❌ Aucune décision prise sur son sigle d'agents ni son rattachement.
+  Domaine pressenti d'après la description : **assistance éducationnelle (web)** —
+  proximité thématique probable avec **EDU_SERVICES** (mutualisation à arbitrer avec EA).
 
 ## Prochaine étape (au cadrage par EA)
 
